@@ -23,7 +23,7 @@
 
 - 👨‍💻 Visit my Portfolio: [https://rahul-65-patra.github.io/My_Portfolio/](https://rahul-65-patra.github.io/My_Portfolio/)
 
-- 📫 Reach me: **patrarahul837@gmail.com**
+- 📫 Reach me: **patrarahu138@gmail.com**
 
 <hr>
 <h3 align="left">Connect with me:</h3>
